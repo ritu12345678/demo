@@ -18,7 +18,7 @@ export default function Page() {
   }
 
   return (
-    <div className="p-10 space-y-6 bg-amber-200">
+    <div className="p-30 space-y-6 bg-amber-100 h-screen">
 
       <UserForm onSubmit={addUser} />
 

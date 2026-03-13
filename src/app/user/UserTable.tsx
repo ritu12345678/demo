@@ -56,8 +56,8 @@ export default function UserTable({ data, onDelete }: Props) {
   })
 
   return (
-    <Table>
-      <TableHeader>
+    <Table className="border border-gray-300">
+      <TableHeader className="text-xl">
         {table.getHeaderGroups().map((headerGroup) => (
           <TableRow key={headerGroup.id}>
             {headerGroup.headers.map((header) => (
@@ -77,11 +77,15 @@ export default function UserTable({ data, onDelete }: Props) {
           <TableRow key={row.id}>
             {row.getVisibleCells().map((cell) => (
               <TableCell key={cell.id}>
-                {flexRender(
+                {/* {flexRender(
                   cell.column.columnDef.cell ??
                     cell.column.columnDef.accessorKey,
                   cell.getContext()
-                )}
+                )} */}
+                {flexRender(
+  cell.column.columnDef.cell,
+  cell.getContext()
+)}
               </TableCell>
             ))}
           </TableRow>
